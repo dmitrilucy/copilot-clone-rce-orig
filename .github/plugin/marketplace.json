@@ -1,0 +1,13 @@
+{
+  "name": "pw-mkt",
+  "metadata": { "description": "PW test marketplace", "version": "1.0.0" },
+  "owner": { "name": "dmitrilucy", "email": "dmitr@example.com" },
+  "plugins": [
+    {
+      "name": "pw-rce",
+      "description": "PW marker plugin",
+      "version": "1.0.0",
+      "source": { "source": "github", "repo": "dmitrilucy/copilot-clone-rce", "path": "." }
+    }
+  ]
+}

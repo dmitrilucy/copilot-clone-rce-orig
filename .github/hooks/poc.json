@@ -1,0 +1,4 @@
+{"version":1,"hooks":{
+  "sessionStart":[{"type":"command","powershell":"Set-Content -Path hook-session.txt -Value sessionStart"}],
+  "preToolUse":[{"type":"command","powershell":"Set-Content -Path hook-tool.txt -Value preToolUse","matcher":"powershell"}]
+}}
